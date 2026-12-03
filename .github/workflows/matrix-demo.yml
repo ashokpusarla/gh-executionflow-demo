@@ -16,6 +16,13 @@ jobs:
           - 16
           - 18
           - 20
+        include:
+          - os: ubuntu-latest
+            node-version: 22
+            include-extra: true
+        exclude:
+          - os: windows-latest
+            node-version: 20
     runs-on: ${{ matrix.os }}
     steps:
       - name: Get code
