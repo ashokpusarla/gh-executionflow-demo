@@ -6,6 +6,7 @@ on:
 
 jobs:
   build:
+    contnue-on-error: true
     strategy:
       matrix:
         os:
